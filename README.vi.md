@@ -243,6 +243,10 @@ workspace thật, khách hàng hay nội dung chat thật.
 
 ## Nhật ký thay đổi
 
+- **v0.8.5** — Ẩn nút list mở session panel gốc cạnh nút
+  Environment; cột Environment thay thế panel đó nên header chỉ còn
+  một nút mở panel. Menu và popover (gồm menu lệnh `/`) gần như đục
+  ở cả sáng và tối, chữ chat phía sau không còn xuyên qua.
 - **v0.8.4** — Ngôn ngữ giao diện Tiếng Việt / English / 中文 trong
   Settings, đồng bộ hai chiều với locale service của DSH (tiếng Việt
   đăng ký thành language pack; phần gốc chưa có từ điển tiếng Việt hiện

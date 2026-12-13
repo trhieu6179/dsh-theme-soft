@@ -261,6 +261,11 @@ only — no real workspace, customer or chat content.
 
 ## Changelog
 
+- **v0.8.5** — The stock session-panel list toggle next to the
+  Environment pill is hidden; the Environment column replaces that
+  panel, so the header keeps one panel button. Menus and popovers
+  (slash menu included) are near-opaque in light and dark so chat text
+  no longer shows through.
 - **v0.8.4** — Interface language Tiếng Việt / English / 中文 in
   Settings, synced two-way with the DSH locale service (Vietnamese
   registered as a language pack; stock areas without a Vietnamese

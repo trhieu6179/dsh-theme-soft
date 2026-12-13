@@ -127,6 +127,8 @@ test('header button toggles the native column instead of opening a popup', () =>
   assert.equal(button.props['aria-haspopup'], undefined)
   assert.ok(client.ENV_CSS.includes('@media (max-width:720px)'))
   assert.ok(client.ENV_CSS.includes('.dts-env-button-label{display:none}'))
+  // Stock session-panel list toggle hidden: Environment replaces it.
+  assert.ok(client.ENV_CSS.includes('button[data-session-panel-toggle]{display:none!important}'))
   assert.ok(!client.ENV_CSS.includes('position:fixed'))
   assert.ok(!client.ENV_CSS.includes('z-index'))
   assert.match(client.ENV_CSS, /\.dts-env\{[^}]*height:100%[^}]*overflow-y:auto/)

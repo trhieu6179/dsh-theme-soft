@@ -179,7 +179,10 @@ test('v0.6.0 white ground: clean canvas, YouTube buttons, neutral shadows', () =
   assert.equal(light('--dsw-alias-bg-layer-3'), '#f2f2f2')
   // Sidebar is white glass tint.
   assert.match(light('--dsw-specific-sidebar-fill'), /^rgba\(255, 255, 255, 0\.72\)$/)
-  assert.match(light('--dsw-menu-surface-fill'), /^rgba\(/)
+  assert.equal(light('--dsw-menu-surface-fill'), 'rgba(255, 255, 255, 0.97)')
+  assert.equal(dark('--dsw-menu-surface-fill'), 'rgba(33, 33, 33, 0.97)')
+  assert.equal(light('--dsw-specific-menu'), 'rgba(255, 255, 255, 0.97)')
+  assert.equal(dark('--dsw-specific-menu'), 'rgba(33, 33, 33, 0.97)')
   assert.match(light('--dsw-specific-input-major'), /^rgba\(/)
   // YouTube buttons via tokens: black primary, #f2f2f2 secondary,
   // hover one step darker, red only as small accent, no orange left.
@@ -231,6 +234,12 @@ test('v0.6.4 glass stylesheet: mesh ground, liquid glass, fallbacks, no motion',
   }
   assert.ok(css.includes('backdrop-filter: blur(20px) saturate(170%)'))
   assert.ok(css.includes('backdrop-filter: blur(22px) saturate(175%)'))
+  // v0.8.5: slash/context menus and popovers near-opaque, both themes.
+  for (const sel of ['[data-trigger-menu]', '[data-menu-popup]', '[data-context-menu]', '[data-quote-popover]']) {
+    assert.ok(css.includes(sel), sel)
+  }
+  assert.ok(css.includes('background: rgba(255, 255, 255, 0.97);'))
+  assert.ok(css.includes('background: rgba(33, 33, 33, 0.97);'))
   assert.ok(css.includes('-webkit-backdrop-filter'))
   assert.ok(css.includes('inset 0 1px 0 rgba(255, 255, 255,'))
   // Fallbacks for no-backdrop-filter and reduced transparency.
@@ -305,9 +314,9 @@ test('v0.6.4 mesh background: soft wash + grain, no marble lines', () => {
   assert.ok(contrast(TOKENS['--dsw-alias-label-secondary'].light, '#fcfcfc') >= 4.5)
 })
 
-test('package version is 0.8.4', () => {
+test('package version is 0.8.5', () => {
   const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'))
-  assert.equal(pkg.version, '0.8.4')
+  assert.equal(pkg.version, '0.8.5')
   assert.equal(pkg.name, 'dsh-theme-soft')
 })
 
