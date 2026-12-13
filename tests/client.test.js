@@ -284,7 +284,7 @@ test('v0.4.1 rose corner-blush pill: gradient, no ring, selectors, contrast', ()
   // Appearance-selected keeps the rose tint; ghost active is YouTube grey.
   assert.equal(TOKENS['--dsw-alias-appearance-selected-fill'].light, '#f3dfe5')
   assert.equal(TOKENS['--dsw-alias-button-ghost-active-fill'].light, '#e5e5e5')
-  // v0.8.6: selectable chips invert when selected (schedule Weekday
+  // v0.8.7: selectable chips invert when selected (schedule Weekday
   // pills were indistinguishable); unselected stay pale, both themes.
   for (const sel of ['button[class*="_pill"][aria-pressed="true"]',
     'button[class*="_pill"][aria-pressed="false"]',
@@ -329,9 +329,9 @@ test('v0.6.4 mesh background: soft wash + grain, no marble lines', () => {
   assert.ok(contrast(TOKENS['--dsw-alias-label-secondary'].light, '#fcfcfc') >= 4.5)
 })
 
-test('package version is 0.8.6', () => {
+test('package version is 0.8.7', () => {
   const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'))
-  assert.equal(pkg.version, '0.8.6')
+  assert.equal(pkg.version, '0.8.7')
   assert.equal(pkg.name, 'dsh-theme-soft')
 })
 
