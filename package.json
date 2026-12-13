@@ -1,0 +1,81 @@
+{
+  "description": "Light and dark theme for DeepSeek Harness with an accent colour picker (rose, blue, green, orange, purple, neutral), a Vietnamese/English/Simplified Chinese interface language synced with the DSH locale service, and an Environment column in the native right sidebar: workspace/branch, MCP connection state, installed plugins, context composition with auto-compact estimate, Git changes and a Create PR link. Official theme/sidebar/slot/locale APIs plus one authenticated read-only host route for Git metadata; no agent tools, no telemetry.",
+  "author": "TrHieu6179",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-remotes"
+      ],
+      "platform": "web"
+    },
+    "compatibility": {
+      "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0",
+    "node": "^24.22.3 || >=26.13.1"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README.vi.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "dsh-theme-soft",
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.2.0-alpha.4 <5"
+  },
+  "private": true,
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "type": "module",
+  "version": "0.8.4",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "theme",
+    "dark-mode",
+    "light-mode",
+    "accent-colour",
+    "liquid-glass",
+    "environment",
+    "context",
+    "mcp",
+    "sidebar",
+    "plugins",
+    "i18n",
+    "vietnamese",
+    "language"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trhieu6179/dsh-theme-soft.git"
+  },
+  "homepage": "https://github.com/trhieu6179/dsh-theme-soft#readme",
+  "bugs": {
+    "url": "https://github.com/trhieu6179/dsh-theme-soft/issues"
+  }
+}
