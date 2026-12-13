@@ -3,8 +3,8 @@
 **English** · [Tiếng Việt](README.vi.md) · [中文](README.zh-CN.md)
 
 A light **and** dark theme for [DeepSeek Harness](https://github.com/deepseek-ai)
-(DSH) in a restrained, YouTube-inspired style, merged with an
-**Environment column** in the native right sidebar. One plugin covers the
+(DSH) in a restrained, YouTube-inspired style, merged with a
+**Claude-style Environment sidebar** column in the native right sidebar. One plugin covers the
 redesign, an accent colour picker, a Vietnamese / English / Simplified
 Chinese interface language, and a floating-card panel showing workspace,
 MCP connections, installed plugins, context composition, auto-compact
@@ -294,4 +294,4 @@ only — no real workspace, customer or chat content.
 
 MIT © 2026 TrHieu6179 — see [LICENSE](LICENSE).
 
-This plugin is not an official DeepSeek product. DSH and DeepSeek names and trademarks belong to their respective owners; the MIT license covers only this plugin's source code and documentation.
+This plugin is not an official DeepSeek or Anthropic product and is not affiliated with Claude. DSH, DeepSeek and Claude names and trademarks belong to their respective owners; the MIT license covers only this plugin's source code and documentation.

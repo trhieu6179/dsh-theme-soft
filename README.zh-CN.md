@@ -3,8 +3,8 @@
 [English](README.md) · [Tiếng Việt](README.vi.md) · **中文**
 
 为 [DeepSeek Harness](https://github.com/deepseek-ai)（DSH）打造的亮色
-**与**暗色主题，采用克制的 YouTube 风格，并合并了原生右侧边栏中的
-**环境栏**。一个插件涵盖界面重设计、强调色选择、越南语 / English /
+**与**暗色主题，采用克制的 YouTube 风格，并合并了原生右侧边栏中
+**Claude 风格的 Environment 侧栏**。一个插件涵盖界面重设计、强调色选择、越南语 / English /
 简体中文界面语言，以及显示工作区、MCP 连接、已安装插件、上下文构成、
 自动压缩状态和 Git 变更的浮动卡片面板。
 
@@ -244,4 +244,4 @@ cordis.patch.yml       注册插件的 bundle patch
 
 MIT © 2026 TrHieu6179 — 见 [LICENSE](LICENSE)。
 
-本插件不是 DeepSeek 的官方产品。DSH 与 DeepSeek 的名称和商标归其各自所有者所有；MIT 许可证仅适用于本插件的源代码与文档。
+本插件不是 DeepSeek 或 Anthropic 的官方产品，与 Claude 无关联。DSH、DeepSeek 与 Claude 的名称和商标归其各自所有者所有；MIT 许可证仅适用于本插件的源代码与文档。

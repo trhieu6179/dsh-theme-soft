@@ -300,22 +300,28 @@ test('plugin sanitizer joins bundle and live entry state without secrets', () =>
   assert.ok(!rendered.includes('source'))
 })
 
-test('shipped plugin files contain no removed-brand references', () => {
-  const files = [
+test('plugin code has no third-party brand references; docs use style wording only', () => {
+  const codeFiles = [
     '../lib/client.js',
     '../src/index.js',
     '../src/environment.js',
-    '../README.md',
-    '../README.vi.md',
-    '../README.zh-CN.md',
     '../LICENSE',
-    '../package.json',
   ]
   const pattern = new RegExp('cla' + 'ude|anthro' + 'pic', 'i')
-  for (const file of files) {
+  for (const file of codeFiles) {
     const text = readFileSync(new URL(file, import.meta.url), 'utf8')
     assert.ok(!pattern.test(text), file)
   }
+  // Docs/package may describe the layout as Claude-style for discoverability,
+  // but must carry a non-affiliation disclaimer and never imply endorsement.
+  const docFiles = ['../README.md', '../README.vi.md', '../README.zh-CN.md']
+  for (const file of docFiles) {
+    const text = readFileSync(new URL(file, import.meta.url), 'utf8')
+    assert.ok(/Claude/.test(text), file)
+    assert.ok(/Anthropic/.test(text), file)
+  }
+  const pkg = readFileSync(new URL('../package.json', import.meta.url), 'utf8')
+  assert.ok(pkg.includes('Claude-style Environment sidebar'))
 })
 
 function findNodes(node, predicate, found = []) {

@@ -1,5 +1,5 @@
 {
-  "description": "Light and dark theme for DeepSeek Harness with an accent colour picker (rose, blue, green, orange, purple, neutral), a Vietnamese/English/Simplified Chinese interface language synced with the DSH locale service, and an Environment column in the native right sidebar: workspace/branch, MCP connection state, installed plugins, context composition with auto-compact estimate, Git changes and a Create PR link. Official theme/sidebar/slot/locale APIs plus one authenticated read-only host route for Git metadata; no agent tools, no telemetry.",
+  "description": "Light and dark theme for DeepSeek Harness with an accent colour picker (rose, blue, green, orange, purple, neutral), a Vietnamese/English/Simplified Chinese interface language synced with the DSH locale service, and a Claude-style Environment sidebar column in the native right sidebar: workspace/branch, MCP connection state, installed plugins, context composition with auto-compact estimate, Git changes and a Create PR link. Official theme/sidebar/slot/locale APIs plus one authenticated read-only host route for Git metadata; no agent tools, no telemetry.",
   "author": "TrHieu6179",
   "dsh": {
     "bundle": {
@@ -68,7 +68,10 @@
     "plugins",
     "i18n",
     "vietnamese",
-    "language"
+    "language",
+    "dsh-plugin",
+    "claude-style",
+    "environment-sidebar"
   ],
   "repository": {
     "type": "git",

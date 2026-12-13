@@ -4,7 +4,7 @@
 
 Theme sáng **và** tối cho [DeepSeek Harness](https://github.com/deepseek-ai)
 (DSH) theo phong cách tiết chế lấy cảm hứng từ YouTube, gộp với cột
-**Environment** trong sidebar phải gốc. Một plugin duy nhất gồm giao diện
+**Environment kiểu Claude (Claude-style)** trong sidebar phải gốc. Một plugin duy nhất gồm giao diện
 mới, chọn màu nhấn, ngôn ngữ giao diện Tiếng Việt / English / 中文 giản
 thể, và bảng thẻ bay hiện workspace, kết nối MCP, plugin đã cài, phân bổ
 context, trạng thái auto-compact và thay đổi Git.
@@ -274,4 +274,4 @@ workspace thật, khách hàng hay nội dung chat thật.
 
 MIT © 2026 TrHieu6179 — xem [LICENSE](LICENSE).
 
-Plugin này không phải sản phẩm chính thức của DeepSeek. Tên và thương hiệu DSH, DeepSeek thuộc về chủ sở hữu tương ứng; giấy phép MIT chỉ áp dụng cho mã nguồn và tài liệu của plugin này.
+Plugin này không phải sản phẩm chính thức của DeepSeek hay Anthropic và không liên kết với Claude. Tên và thương hiệu DSH, DeepSeek, Claude thuộc về chủ sở hữu tương ứng; giấy phép MIT chỉ áp dụng cho mã nguồn và tài liệu của plugin này.
