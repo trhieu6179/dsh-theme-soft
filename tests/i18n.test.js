@@ -224,7 +224,7 @@ test('duplicate vi registration does not break dictionary registration', () => {
 
 test('package is clean: files whitelist, no install scripts, minimal deps', () => {
   const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'))
-  assert.equal(pkg.version, '0.8.5')
+  assert.equal(pkg.version, '0.8.6')
   assert.deepEqual(pkg.files, [
     'src', 'lib', 'cordis.patch.yml',
     'README.md', 'README.vi.md', 'README.zh-CN.md', 'LICENSE',

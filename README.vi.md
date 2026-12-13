@@ -243,6 +243,10 @@ workspace thật, khách hàng hay nội dung chat thật.
 
 ## Nhật ký thay đổi
 
+- **v0.8.6** — Chip lựa chọn đang chọn (pill ngày trong lịch chạy
+  và pill bật/tắt tương tự) nay đảo màu đen/trắng, chữ đậm, viền rõ;
+  chip chưa chọn giữ nhạt. Trước đây mọi pill cùng vệt hồng nhạt nên
+  không phân biệt được ngày đang chọn.
 - **v0.8.5** — Ẩn nút list mở session panel gốc cạnh nút
   Environment; cột Environment thay thế panel đó nên header chỉ còn
   một nút mở panel. Menu và popover (gồm menu lệnh `/`) gần như đục

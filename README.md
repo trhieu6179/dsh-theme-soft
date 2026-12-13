@@ -261,6 +261,10 @@ only — no real workspace, customer or chat content.
 
 ## Changelog
 
+- **v0.8.6** — Selected form chips (schedule Weekday pills and
+  similar toggle pills) now invert black/white with bold text and a
+  clear ring; unselected chips stay pale. Previously every pill wore
+  the same soft blush, so the selected day was indistinguishable.
 - **v0.8.5** — The stock session-panel list toggle next to the
   Environment pill is hidden; the Environment column replaces that
   panel, so the header keeps one panel button. Menus and popovers
